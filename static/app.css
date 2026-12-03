@@ -51,8 +51,7 @@ a, button { -webkit-tap-highlight-color: transparent; }
   padding: 30px 15px 19px; background: var(--rail); color: #fff; border-right: 1px solid #2c2c4a;
 }
 .brand { display: flex; align-items: center; gap: 11px; padding: 0 11px; text-decoration: none; }
-.brand-mark { display: grid; place-items: center; width: 41px; height: 41px; background: #d8cafd; color: #322950; border-radius: 9px; }
-.brand-mark svg { width: 26px; height: 26px; }
+.brand-mark { display: block; flex: none; width: 36px; height: auto; border-radius: 20%; }
 .brand strong, .brand span, .rail-foot strong, .rail-foot span { display: block; }
 .brand strong { font-size: 17px; letter-spacing: .06em; }
 .brand div span { font-size: 11px; color: var(--rail-muted); }
@@ -354,7 +353,6 @@ select { appearance: auto; min-height: 38px; padding: 0 8px; background: #fff; b
   .shell { grid-template-columns: 135px minmax(0,1fr); }
   .rail { padding-inline: 8px; }
   .brand { padding-inline: 5px; gap: 5px; }
-  .brand-mark { width: 30px; height: 34px; }
   .brand div span { font-size: 10px; }
   #navigation a { padding: 9px 6px; gap: 6px; }
   .dashboard-grid { grid-template-columns: minmax(0,1fr); }
