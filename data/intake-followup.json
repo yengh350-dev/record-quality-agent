@@ -1,0 +1,326 @@
+{
+  "schema": "record-quality/intake.v1",
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "SYN-A001",
+      "meta": {
+        "dept": "骨科",
+        "ward": "模拟 2 病区",
+        "age": 0,
+        "sex": "男",
+        "admit_at": "2026-10-02T08:00+08:00",
+        "discharge_at": "2026-10-03T20:00"
+      },
+      "docs": {
+        "admission": {
+          "clinician": "模拟医师 B",
+          "created_at": "2026-10-02T09:00",
+          "age": null,
+          "sex": "男",
+          "chief": "",
+          "onset_at": "2026-09-28T08:00",
+          "side": "左侧",
+          "illness": "教学病例演示：左侧出现局部不适。入院前事件均为合成记录。",
+          "past": "既往史由模拟表单确认。",
+          "surgery_history": "模拟表单未记录既往操作。",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "personal": "本节为合成个人史。",
+          "family": "本节为合成家族史。",
+          "physical": "演示场景记录体位及一般情况。",
+          "temperature": "36.6",
+          "pulse": "76",
+          "breath": "18",
+          "pressure": "118/76",
+          "specialty": "图例标记：左侧。",
+          "tests": "已在模拟检验报告页给出对应来源。",
+          "diagnosis": "演示文书归类 · 局部不适"
+        },
+        "course": {
+          "clinician": "模拟医师 B",
+          "created_at": "2026-10-02T10:00",
+          "features": "左侧局部不适，拟复核记录来源。",
+          "differential": "已记录备选文书判断，交由模拟科室复核。",
+          "plan": "查验原记录并完成资料归档。",
+          "diagnosis": "演示文书归类 · 局部不适",
+          "side": "右侧",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "reference": null,
+          "test": "培训检验项 A",
+          "result_value": "8.1",
+          "result_unit": "演示单位"
+        },
+        "lab": {
+          "test": "培训检验项 A",
+          "sample_at": "2026-10-02T08:30",
+          "report_at": "2026-10-02T09:30",
+          "result_value": "8.1",
+          "result_unit": "演示单位",
+          "recorded_by": "模拟检验员"
+        },
+        "procedure": {
+          "clinician": "模拟医师 B",
+          "created_at": "2026-10-02T22:00",
+          "planned": "模拟操作 A",
+          "performed": "模拟操作 A",
+          "side": "左侧",
+          "consent_at": "2026-10-02T19:00",
+          "started_at": "2026-10-02T20:00",
+          "ended_at": "2026-10-02T21:00",
+          "complication": "演示操作已记录。"
+        },
+        "discharge": {
+          "clinician": "模拟医师 B",
+          "created_at": "2026-10-03T21:00",
+          "reason": "局部不适",
+          "diagnosis": "演示文书归类 · 局部不适",
+          "side": "左侧",
+          "hospital_course": "已完成模拟记录的归档与回顾。",
+          "instructions": "此处仅演示文书要素。",
+          "review_plan": "按模拟工作流完成记录复核。",
+          "status": "演示流程已完成",
+          "actual_discharge": "2026-10-03T20:00",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "procedure_performed": "模拟操作 A",
+          "procedure_side": "左侧",
+          "operation_performed": "是"
+        }
+      }
+    },
+    {
+      "id": "SYN-A002",
+      "meta": {
+        "dept": "康复医学科",
+        "ward": "模拟 4 病区",
+        "age": 33,
+        "sex": "男",
+        "admit_at": "2026-10-04T08:00",
+        "discharge_at": "2026-10-05T20:00"
+      },
+      "docs": {
+        "admission": {
+          "clinician": "模拟医师 D",
+          "created_at": "2026-10-04T09:00",
+          "age": 33,
+          "sex": "男",
+          "chief": "左侧症状记录待整理约四天。",
+          "onset_at": "2026-09-30T08:00",
+          "side": "左侧",
+          "illness": "教学病例演示：左侧出现症状记录待整理。入院前事件均为合成记录。",
+          "past": "既往史由模拟表单确认。",
+          "surgery_history": "模拟表单未记录既往操作。",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "personal": "本节为合成个人史。",
+          "family": "本节为合成家族史。",
+          "physical": "演示场景记录体位及一般情况。",
+          "temperature": "36.6",
+          "pulse": "76",
+          "breath": "18",
+          "pressure": "118/76",
+          "specialty": "图例标记：左侧。",
+          "tests": "已在模拟检验报告页给出对应来源。",
+          "diagnosis": "演示文书归类 · 症状记录待整理"
+        },
+        "course": {
+          "clinician": "模拟医师 D",
+          "created_at": "2026-10-04T10:00",
+          "features": "左侧症状记录待整理，拟复核记录来源。",
+          "differential": "已记录备选文书判断，交由模拟科室复核。",
+          "plan": "查验原记录并完成资料归档。",
+          "diagnosis": "演示文书归类 · 症状记录待整理",
+          "side": "左侧",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "reference": "依据模拟入院记录的现病史与查体字段。",
+          "test": "培训检验项 B",
+          "result_value": "99.1",
+          "result_unit": "演示单位"
+        },
+        "lab": {
+          "test": "培训检验项 A",
+          "specimen": "模拟标本",
+          "sample_at": "2026-10-04T08:30",
+          "report_at": "2026-10-04T09:30",
+          "result_value": "8.3",
+          "result_unit": "演示单位",
+          "recorded_by": null
+        },
+        "procedure": {
+          "clinician": "模拟医师 D",
+          "created_at": "2026-10-04T22:00",
+          "planned": "模拟操作 A",
+          "performed": "模拟操作 A",
+          "side": "左侧",
+          "consent_at": "2026-10-04T19:00",
+          "started_at": "2026-10-04T20:00",
+          "ended_at": "2026-10-04T21:00",
+          "complication": "演示操作已记录。"
+        },
+        "discharge": {
+          "clinician": "模拟医师 D",
+          "created_at": "2026-10-05T21:00",
+          "reason": "症状记录待整理",
+          "diagnosis": "演示文书归类 · 症状记录待整理",
+          "side": "左侧",
+          "hospital_course": "已完成模拟记录的归档与回顾。",
+          "instructions": "此处仅演示文书要素。",
+          "review_plan": "按模拟工作流完成记录复核。",
+          "status": "演示流程已完成",
+          "actual_discharge": "2026-10-05T20:00",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "procedure_performed": "模拟操作 A",
+          "procedure_side": "左侧",
+          "operation_performed": "是"
+        }
+      }
+    },
+    {
+      "id": "SYN-A003",
+      "meta": {
+        "dept": "骨科",
+        "ward": "模拟 2 病区",
+        "age": 35,
+        "sex": "男",
+        "admit_at": "2026-10-06T08:00",
+        "discharge_at": "2026-10-07T20:00"
+      },
+      "docs": {
+        "admission": {
+          "clinician": "模拟医师 F",
+          "created_at": "2026-10-06T09:00",
+          "age": 35,
+          "sex": "男",
+          "chief": "左侧局部不适约四天。",
+          "onset_at": "2026-10-02T08:00",
+          "side": "左侧",
+          "illness": "教学病例演示：左侧出现局部不适。入院前事件均为合成记录。",
+          "past": "既往史由模拟表单确认。",
+          "surgery_history": "模拟表单未记录既往操作。",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "personal": "本节为合成个人史。",
+          "family": "本节为合成家族史。",
+          "physical": "演示场景记录体位及一般情况。",
+          "temperature": "36.6",
+          "pulse": "76",
+          "breath": "18",
+          "pressure": "118/76",
+          "specialty": "图例标记：左侧。",
+          "tests": "已在模拟检验报告页给出对应来源。",
+          "diagnosis": "演示文书归类 · 局部不适"
+        },
+        "procedure": {
+          "clinician": "模拟医师 F",
+          "created_at": "2026-10-06T22:00",
+          "planned": "模拟操作 A",
+          "performed": "模拟操作 A",
+          "side": "左侧",
+          "consent_at": "2026-10-06T19:00",
+          "started_at": "2026-10-06T20:00",
+          "ended_at": "2026-10-06T21:00",
+          "complication": "演示操作已记录。"
+        },
+        "discharge": {
+          "clinician": "模拟医师 F",
+          "created_at": "2026-10-07T21:00",
+          "reason": "局部不适",
+          "diagnosis": "演示文书归类 · 局部不适",
+          "side": "左侧",
+          "hospital_course": "已完成模拟记录的归档与回顾。",
+          "instructions": "此处仅演示文书要素。",
+          "review_plan": "按模拟工作流完成记录复核。",
+          "status": "演示流程已完成",
+          "actual_discharge": "2026-10-07T20:00",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "procedure_performed": "模拟操作 A",
+          "procedure_side": "左侧",
+          "operation_performed": "是"
+        }
+      }
+    },
+    {
+      "id": "SYN-A005",
+      "meta": {
+        "dept": "全科医学科",
+        "ward": "模拟 1 病区",
+        "age": 50,
+        "sex": "女",
+        "admit_at": "2026-10-02T08:00",
+        "discharge_at": "2026-10-03T20:00"
+      },
+      "docs": {
+        "admission": {
+          "clinician": "模拟医师 C",
+          "created_at": "2026-10-02T09:00",
+          "age": 50,
+          "sex": "女",
+          "chief": "右侧活动受限约四天。",
+          "onset_at": "2026-09-28T08:00",
+          "side": "右侧",
+          "illness": "教学病例演示：右侧出现活动受限。入院前事件均为合成记录。",
+          "past": "既往史由模拟表单确认。",
+          "surgery_history": "模拟表单未记录既往操作。",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "personal": "本节为合成个人史。",
+          "family": "本节为合成家族史。",
+          "physical": "演示场景记录体位及一般情况。",
+          "temperature": "36.6",
+          "pulse": "76",
+          "breath": "18",
+          "pressure": "118/76",
+          "specialty": "图例标记：右侧。",
+          "tests": "已在模拟检验报告页给出对应来源。",
+          "diagnosis": "演示文书归类 · 活动受限"
+        },
+        "course": {
+          "clinician": "模拟医师 C",
+          "created_at": "2026-10-02T10:00",
+          "features": "右侧活动受限，拟复核记录来源。",
+          "differential": "已记录备选文书判断，交由模拟科室复核。",
+          "plan": "查验原记录并完成资料归档。",
+          "diagnosis": "演示文书归类 · 活动受限",
+          "side": "右侧",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "reference": "依据模拟入院记录的现病史与查体字段。",
+          "test": "培训检验项 A",
+          "result_value": "10.0",
+          "result_unit": "演示单位"
+        },
+        "lab": {
+          "test": "培训检验项 A",
+          "specimen": "模拟标本",
+          "sample_at": "2026-10-02T08:30",
+          "report_at": "2026-10-02T09:30",
+          "result_value": "10.0",
+          "result_unit": "演示单位",
+          "recorded_by": "模拟检验员"
+        },
+        "procedure": {
+          "clinician": "模拟医师 C",
+          "created_at": "2026-10-02T22:00",
+          "planned": "模拟操作 A",
+          "performed": "模拟操作 A",
+          "side": "右侧",
+          "consent_at": "2026-10-02T19:00",
+          "started_at": "2026-10-02T20:00",
+          "ended_at": "2026-10-02T21:00",
+          "complication": "演示操作已记录。"
+        },
+        "discharge": {
+          "clinician": "模拟医师 C",
+          "created_at": "2026-10-03T21:00",
+          "reason": "活动受限",
+          "diagnosis": "演示文书归类 · 活动受限",
+          "side": "右侧",
+          "hospital_course": "",
+          "instructions": "此处仅演示文书要素。",
+          "review_plan": "按模拟工作流完成记录复核。",
+          "status": "演示流程已完成",
+          "actual_discharge": "2026-10-03T20:00",
+          "allergy": "本演示记录未填写阳性过敏史",
+          "procedure_performed": "模拟操作 C",
+          "procedure_side": "右侧",
+          "operation_performed": "是"
+        }
+      }
+    }
+  ]
+}

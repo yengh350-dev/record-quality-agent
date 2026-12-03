@@ -1,0 +1,128 @@
+/* Record identifiers and ruled sections use the same stationery on screen and A4. */
+.clinical-sheet { --chart-ink:#283d52; --chart-rule:#ccd4db; --chart-warm:#90574b; color:var(--chart-ink); background:#fffefa; border:1px solid #cfd5d8; border-radius:2px; padding:clamp(20px,3vw,42px); box-shadow:0 7px 24px #36435b0a; min-width:0; }
+.chart-heading-line,.chart-section-title,.chart-signoff { display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap; }
+.chart-head { border-top:4px double #445a6b; }
+.chart-heading-line { padding:20px 0 16px; }
+.chart-heading-line h2 { font:650 clamp(24px,3vw,36px)/1.35 "Songti SC","Noto Serif CJK SC",serif; color:#22384c; margin:0; letter-spacing:.04em; }
+.chart-state { border:1px solid #ac8172; border-radius:2px; color:#8a473b; font-size:12px; padding:3px 8px; letter-spacing:.1em; }
+.chart-register { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin:0; border-block:1px solid var(--chart-rule); }
+.chart-register div { padding:10px 14px 12px 0; }
+.chart-register dt,.chart-signoff>span { color:#5b6471; font-size:12px; }
+.chart-register dd { line-height:1.5; font-size:14px; font-weight:620; margin:3px 0 0; overflow-wrap:anywhere; }
+.chart-section-title { padding:21px 0 9px; border-bottom:1px solid var(--chart-rule); }
+.chart-section-title h3 { font-size:17px; margin:0; color:var(--chart-ink); }
+.chart-section-title>span { color:#5a6370; font-size:13px; }
+.chart-signoff { border-top:1px solid var(--chart-rule); margin-top:21px; padding-top:11px; }
+.chart-signoff>span { letter-spacing:.06em; }
+.case-chart .finding-filters { padding:12px 0 7px; }
+.case-chart .finding-lines { border:0; border-radius:0; background:transparent; }
+.case-chart .finding-line { background:transparent; padding-inline:2px; }
+.case-chart .finding-line:hover { background:#eef2f7; }
+.chart-print,.chart-empty { margin:0; }
+.chart-print { white-space:nowrap; }
+.chart-manual-title { font-weight:bold; margin:14px 0; }
+.chart-evidence-list { margin:0; }
+.chart-evidence-list>div { display:grid; grid-template-columns:minmax(120px,30%) minmax(0,1fr); border-bottom:1px solid #e1e5e7; }
+.chart-evidence-list dt,.chart-evidence-list dd { padding:9px; margin:0; }
+.chart-evidence-list dt { color:#596573; background:#f2f3f1; }
+.chart-evidence-list dd,.chart-manual-decision p { overflow-wrap:anywhere; white-space:pre-wrap; }
+.chart-manual-decision { padding:13px 0; }
+.manual-chart .review-sheet { border:0; padding:0; }
+.chart-print-item { padding:9px 0; border-bottom:1px solid #b6c1c8; }
+.chart-print-item h4,.chart-print-item p { margin:2px 0; }
+.print-chart-only { display:none; }
+@media (max-width:660px) {
+ .clinical-sheet { padding:16px 13px; }
+ .chart-register { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .chart-register div { padding:7px 6px 7px 0; }
+ .chart-heading-line h2 { font-size:23px; }
+ .chart-section-title { gap:6px; }
+ .chart-evidence-list>div { grid-template-columns:1fr; }
+}
+@page clinical-form {
+ size:A4 portrait; margin:15mm 16mm;
+ @bottom-right { content:counter(page) " / " counter(pages); color:#536071; font:9pt sans-serif; }
+}
+@media print {
+ html:has(.clinical-sheet), body:has(.clinical-sheet) { background:#fff !important; min-height:0 !important; }
+ body:has(.clinical-sheet) :is(.shell,#workspace) { min-height:0 !important; }
+ body:has(.clinical-sheet) :is(.rail,.topbar,.folder-up,.toast,.skip,main>footer,.chart-print,.screen-chart-only) { display:none !important; }
+ body:has(.clinical-sheet) :is(.shell,#workspace,#app) { display:block !important; margin:0 !important; padding:0 !important; width:auto !important; max-width:none !important; background:#fff !important; }
+ body:has(.clinical-sheet) { page:clinical-form; }
+ #app:has(.clinical-sheet) > :not(.clinical-sheet,.recheck-grid), .recheck-grid:has(.clinical-sheet)>:not(#recheck-report) { display:none !important; }
+ .recheck-grid:has(.clinical-sheet), #recheck-report:has(.clinical-sheet) { display:block !important; background:#fff !important; border:0 !important; box-shadow:none !important; margin:0 !important; padding:0 !important; }
+ .clinical-sheet { display:block; page:clinical-form; padding:0; border:0; box-shadow:none; background:#fff; font:10pt/1.55 system-ui,sans-serif; overflow:visible; }
+ .clinical-sheet .print-chart-only { display:block; }
+ .chart-head,.chart-register,.chart-section-title,.chart-print-item h4,.chart-heading-line { break-inside:avoid; }
+ .chart-section-title,.chart-print-item h4 { break-after:avoid; }
+ .chart-register { grid-template-columns:repeat(4,minmax(0,1fr)); }
+ .chart-print-item { break-inside:avoid; overflow-wrap:anywhere; font-size:10pt; }
+ .chart-print-item>div { break-inside:avoid; }
+ .clinical-sheet a { color:inherit; text-decoration:none; }
+ .manual-chart :is(.finding-actions,#appeal), .manual-chart .review-sheet .decision-note { display:none; }
+ .chart-empty { padding:12px 0; }
+}
+.chart-desk { max-width:1080px; margin-inline:auto; display:grid; grid-template-columns:minmax(270px,.84fr) minmax(0,1.16fr); gap:16px; }
+.chart-archive-tray { grid-column:1/-1; border-block:1px solid #c6cdd2; }
+.chart-archive-tray>summary,.chart-edit-tray>summary { padding:10px 3px; cursor:pointer; color:#354b61; font-weight:650; }
+.chart-archive-tray>summary span { font-weight:440; font-size:12px; margin-left:10px; color:#596b78; }
+.chart-archive-tray .recheck-shelf { display:grid; grid-template-columns:minmax(150px,.34fr) minmax(200px,1fr); gap:22px; padding:12px; border:0; border-radius:0; background:#f2f1ed; }
+.chart-archive-tray .recheck-case { margin:0; border:0; }
+.chart-desk.has-sheet { grid-template-columns:minmax(0,1fr); max-width:960px; }
+.chart-edit-tray { grid-column:1/-1; }
+.chart-desk.has-sheet #recheck-report { grid-row:2; }
+.recheck-report:has(.clinical-sheet) { border:none; box-shadow:none; overflow:visible; }
+.recheck-chart .recheck-score { display:flex; align-items:center; justify-content:flex-start; gap:clamp(16px,5vw,70px); margin:0; border:0; border-radius:0; padding:12px 0; background:transparent; }
+.recheck-chart .recheck-score>div { display:flex; align-items:baseline; gap:10px; white-space:normal; flex-wrap:wrap; border:0; background:none; padding:0; }
+.recheck-chart .recheck-score strong { font:620 30px/1.15 Georgia,serif; color:#344d66; }
+.recheck-chart .recheck-filters { padding:10px 0; }
+.recheck-chart .recheck-findings { padding:0; }
+.recheck-chart .recheck-finding { background:transparent; border:none; border-top:1px solid #d6dce0; border-radius:0; box-shadow:none; }
+.recheck-chart .recheck-fingerprints { margin:17px 0 9px; }
+.recheck-chart .recheck-result-actions { flex-wrap:wrap; margin:12px 0 0; padding:10px 0 0; }
+.chart-edits { border-bottom:1px solid #d3d9dc; }
+.chart-edit-labels,.chart-edit-row { display:grid; grid-template-columns:1fr 1.2fr 1.2fr; }
+.chart-edit-labels { font-size:12px; color:#4d6070; background:#f0f1ed; }
+.chart-edit-row { border-top:1px solid #e0e3e3; }
+.chart-edit-row>* { padding:8px; min-width:0; overflow-wrap:anywhere; white-space:pre-wrap; }
+.chart-edit-labels>* { padding:6px 8px; }
+.chart-edit-row>div:last-child { background:#f2f5f9; }
+.chart-edit-row strong small { display:block; font-weight:420; color:#596777; }
+.chart-edit-row div>span:first-child:not(.recheck-missing) { display:none; }
+.chart-empty,.chart-caution { font-size:13px; color:#555e67; padding:9px 0 0; line-height:1.6; }
+.chart-events { margin:0; padding:0; list-style:none; }
+.chart-events li { padding:9px 0; border-bottom:1px solid #d8dddf; overflow-wrap:anywhere; }
+.chart-events strong { color:#855442; margin-right:10px; }
+.chart-events span { color:#586a75; font-size:12px; }
+.chart-events p { margin:4px 0; white-space:pre-wrap; }
+@media screen and (max-width:750px) {
+ .chart-desk { grid-template-columns:minmax(0,1fr); }
+ .chart-archive-tray .recheck-shelf { grid-template-columns:minmax(0,1fr); }
+ .chart-edit-labels { display:none; }
+ .chart-edit-row { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .chart-edit-row>strong { grid-column:1/-1; padding-bottom:2px; }
+ .chart-edit-row>strong small { display:inline; margin-left:6px; }
+ .chart-edit-row div>span:first-child:not(.recheck-missing) { display:block; font-size:11px; color:#5d6a78; }
+ .recheck-chart .recheck-score { display:grid; grid-template-columns:1fr auto 1fr; gap:5px; }
+ .recheck-chart .recheck-score>div { display:grid; gap:3px; }
+}
+@media print {
+ .recheck-chart :is(.recheck-result-actions .btn,.chart-print) { display:none !important; }
+ .recheck-chart .recheck-score { padding-block:7px; }
+ .recheck-chart .chart-edit-row { break-inside:avoid; }
+ .recheck-chart .chart-section-title { padding-top:12px; }
+ .recheck-chart .chart-register { border-bottom:1px solid #888; }
+ .chart-events li { break-inside:avoid; }
+}
+
+@media screen {
+ .chart-desk>.recheck-editor,.chart-desk>.recheck-report:not(:has(.clinical-sheet)),.chart-edit-tray .recheck-editor { background:#fffefa; border:1px solid #cfd5d8; border-radius:2px; }
+ .chart-desk .panel-h { border-top:3px double #4c6275; padding:17px 16px; }
+ .chart-desk .panel-h h2 { font:650 22px/1.4 "Songti SC", serif; color:#293e53; }
+ .chart-desk .recheck-original { background:#f5f4f0; border-color:#d9d9d5; }
+ .chart-desk .recheck-wait { background:#f5f1e9; border:0; border-radius:0; }
+ .chart-desk .recheck-finding-title strong { font-size:14px; }
+ .chart-desk .recheck-finding-title small,.chart-desk .recheck-flag { font-size:11px; }
+ .chart-desk .recheck-findings { margin-inline:0; }
+ .recheck-chart .recheck-finding summary { padding:10px 0; }
+}

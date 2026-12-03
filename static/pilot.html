@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>病历质控试用记录 · 病案镜</title><link rel="stylesheet" href="/static/pilot.css"><script type="module" src="/static/pilot.js"></script></head>
+<body class="chart" data-project="12-record-quality" data-product="病案镜"><main>
+<nav class="mast"><a href="/">← 返回病案镜</a><span>质控科与信息科</span></nav>
+<header class="cover"><img src="/static/assets/task-desk.webp" alt=""><div class="cover-copy"><p class="form-name">科室试用会审单</p>
+<h1>病历质控试用记录</h1><p>先复算内置病例的规则结果，再由质控人员核对原文和复查记录。</p></div></header>
+<nav aria-label="本轮评审进度" class="folio-index">
+<a href="#sample"><span>样例核验</span><strong id="meter-auto">待运行</strong></a>
+<a href="#onsite"><span>现场依据</span><strong id="meter-manual">0 / 3</strong></a>
+<a href="#meeting"><span>试点意见</span><strong id="meter-meeting">待登记</strong></a></nav>
+<div class="spread"><div class="evidence-column">
+<section class="agenda" aria-labelledby="decision-title"><h2 id="decision-title">本轮待跟进</h2>
+<p id="review-summary" aria-live="polite"></p><ul id="review-gaps"></ul></section>
+<section id="sample"><h2>样例实测</h2><p>用随包样例重跑固定检查，逐项核对结果。</p><button id="run">运行样例核验</button><p id="run-state" role="status"></p><div id="checks"></div></section>
+<section id="onsite"><h2>现场使用记录</h2><p>请填写现场观察，避免录入个人信息。</p>
+<details class="setup-hint"><summary>在哪个工作区操作</summary><p>办理演示病例时，在 Finder 项目文件夹打开「现场试用 → 打开试用工作台」，单独保存试用操作。</p></details>
+<form id="manual"><details class="task-fold" id="task-0" open>
+          <summary><span>证据能否定位到原文</span><small data-task-state>未评估</small></summary>
+          <fieldset data-task="0"><legend class="visually-hidden">证据能否定位到原文</legend>
+            <p>在 RX-001 选择部位不一致这项发现，分别打开两份文书，核对部位原文并判断这条发现是否可采纳。 <a href="/#case/RX-001" target="_blank" rel="noopener">打开病例</a></p>
+            <label>现场结论<select name="outcome"><option>未评估</option><option>符合需要</option><option>需要改进</option><option>本次不适用</option></select></label>
+            <label>观察与依据<textarea maxlength="800" name="note" rows="2"></textarea></label>
+          </fieldset></details><details class="task-fold" id="task-1" >
+          <summary><span>交班时能否区分机器结论与人工决定</span><small data-task-state>未评估</small></summary>
+          <fieldset data-task="1"><legend class="visually-hidden">交班时能否区分机器结论与人工决定</legend>
+            <p>在试用库选一个科室，核对一项发现的原文并冻结交班底单。办理一项后重开 H 编号，区分机器发现、人工决定与接班时仍待办的项。 <a href="/#review-queue" target="_blank" rel="noopener">打开交班单</a></p>
+            <label>现场结论<select name="outcome"><option>未评估</option><option>符合需要</option><option>需要改进</option><option>本次不适用</option></select></label>
+            <label>观察与依据<textarea maxlength="800" name="note" rows="2"></textarea></label>
+          </fieldset></details><details class="task-fold" id="task-2" >
+          <summary><span>是否适合本院试点</span><small data-task-state>未评估</small></summary>
+          <fieldset data-task="2"><legend class="visually-hidden">是否适合本院试点</legend>
+            <p>由本院质控员选定待验证科室、规则和抽样方法，信息科记录所需接口与访问控制。 </p>
+            <label>现场结论<select name="outcome"><option>未评估</option><option>符合需要</option><option>需要改进</option><option>本次不适用</option></select></label>
+            <label>观察与依据<textarea maxlength="800" name="note" rows="2"></textarea></label>
+          </fieldset></details>
+<details class="time-fold"><summary>同一任务用时（选填）</summary><fieldset class="timing"><legend class="visually-hidden">用时核对</legend>
+<label>常规方式（分钟）<input type="number" min="0.1" max="10080" step="0.1" name="baseline"></label>
+<label>使用工作台（分钟）<input type="number" min="0.1" max="10080" step="0.1" name="observed"></label><output id="time-difference"></output></fieldset></details></form><p id="save-state" role="status"></p></section>
+</div><aside class="review-column">
+<section id="meeting" class="minutes"><h2>试点意见</h2><p id="meeting-state" role="status"></p>
+<div id="meeting-saved"></div><details id="meeting-editor"><summary>登记或修订意见</summary>
+<form id="meeting-form"><label>评审选择<select name="verdict" required><option value="">请选择</option><option>安排小范围试点</option><option>补证后再议</option><option>暂缓试点</option></select></label>
+<label>试点范围或评审理由<textarea name="scope" rows="2" maxlength="400" placeholder="例：先在一个科室的合成病例交班中试用" required></textarea></label>
+<label>下一步与验证条件<textarea name="next" rows="2" maxlength="400" required></textarea></label>
+<label>跟进岗位（选填）<input name="owner" maxlength="80" placeholder="质控科、信息科"></label>
+<label>复看日期（选填）<input name="due" type="date" min="1900-01-01" max="9999-12-31"></label>
+<button type="submit">登记本轮意见</button><p id="meeting-feedback" role="status"></p></form></details>
+<button class="quiet" id="withdraw" hidden>撤回本轮意见</button></section>
+<details id="handoff"><summary>接手上轮试用记录</summary><div class="handoff-inner">
+<p>选择同一产品导出的 JSON，预览后开始新一轮。上轮结论保留作对照。</p>
+<label for="import-file">上轮记录（JSON，最多 128 KB）</label><input id="import-file" type="file" accept=".json,application/json">
+<p id="import-state" role="status"></p><button id="accept" hidden>以上轮为参照，开始复验</button></div></details>
+<section aria-labelledby="scope-title" class="bound"><h2 id="scope-title">试点范围</h2><p id="scope">本机单工作区，使用合成病历和预置规则。医院部署另需验证本院规则、身份权限、病案系统对接及真实工作负荷。</p></section></aside></div>
+<section id="comparison" tabindex="-1" hidden><h2>两轮记录对照</h2><p id="prior-heading"></p><p id="carry-forward"></p>
+<details id="compare-rows"><summary>逐项查看上轮与本轮依据</summary><div id="auto-compare"></div><div id="manual-compare"></div></details>
+<button class="quiet" id="detach" type="button">移除上轮参照</button></section>
+<footer><button id="download" disabled>导出本次记录 JSON</button><button id="print" disabled>打印记录</button>
+<button id="reset" class="quiet">清空现场登记</button></footer></main></body></html>

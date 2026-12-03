@@ -1,0 +1,113 @@
+/* A working hospital folio: the ink changes with a document's purpose. */
+.shift-sheet {
+  --shift-ink:#233950;
+  --shift-rule:#c8d1db;
+  --shift-muted:#526278;
+  max-width:960px;
+  color:var(--shift-ink);
+  font-variant-numeric:tabular-nums;
+}
+.shift-sheet .round-heading {
+  border-bottom:3px double #8796a5;
+  padding-block:6px 18px;
+}
+.round-heading h1 {
+  font-family:"Songti SC","STSong",serif;
+  color:#203651;
+  letter-spacing:.015em;
+}
+.shift-byline {margin-bottom:22px;border-bottom:0;color:var(--shift-muted)}
+.round-front {
+  position:relative;
+  background:#fcfaf6;
+  border:1px solid #bac6d3;
+  margin:0 0 26px;
+}
+.round-front>header,.round-line,.round-route,.round-notebook,.round-docs {
+  display:flex;align-items:center;flex-wrap:wrap;
+}
+.round-front>header {
+  padding:11px 22px;
+  justify-content:space-between;
+  gap:8px;
+  background:#e9edf4;
+  border-bottom:1px solid #bdc9d7;
+}
+.round-front>header h2 {font-size:1.05rem;font-weight:700;margin:0}
+.round-front>header>span,.round-origin,.round-order,.round-docs {color:#4e5e76;font-size:.86rem}
+.round-next {padding:20px 24px 7px}
+.round-line {gap:11px;line-height:1.6}
+.round-risk {
+  color:#623d25;background:#f4e7cc;
+  border:1px solid #d2b38b;
+  font-weight:650;
+  padding:1px 8px;
+  font-size:.8rem;
+}
+.round-risk.risk-high {color:#88392e;background:#f8e7de;border-color:#d7afa0}
+.round-risk.risk-low {color:#3f4e69;background:#edf0f7;border-color:#b9c6d5}
+.round-next h3 {font-family:"Songti SC","STSong",serif;font-size:1.5rem;line-height:1.38;margin:10px 0 4px;overflow-wrap:anywhere}
+.round-docs {gap:6px;margin:0 0 12px}
+.round-empty {padding:14px 22px;color:#51617a}
+.round-order {margin:4px 24px 14px}
+.round-order>summary,.round-mark>summary {cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:4px}
+.round-order p,.round-notebook p {margin:7px 0}
+.round-notebook {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 12px;align-items:start;
+  border-top:1px dashed #bac5d2;padding:11px 22px;background:#f4f0f6;color:#5e476d;
+}
+.round-notebook>details>summary {cursor:pointer;font-weight:650}
+.round-notebook summary svg {vertical-align:middle}
+.round-notebook b {margin-inline-start:.4em;font-family:ui-monospace,monospace}
+.round-notebook ul {padding-inline-start:1.3em;margin:10px 0 0}
+.round-notebook li {margin-bottom:10px}
+.round-notebook li p,.round-note p,.round-history p {white-space:pre-wrap;overflow-wrap:anywhere}
+.round-notebook a {color:#624778;text-underline-offset:3px}
+.shift-compare .queue-caption {border-color:#a6b5c4}
+.shift-compare,.shift-sheet .shift-receipt {box-shadow:none}
+.shift-compare .shift-time {margin:.7em 0}
+.shift-group summary>strong,.shift-zero>strong {font-family:ui-monospace,monospace}
+.shift-group li {border-left:0;border-bottom:1px dotted #d5dbe2;padding:8px 0}
+.shift-group li:last-child {border:0}
+.round-return {margin:0 auto 14px;border-block:1px solid #bfccda;background:#eff3f8;color:#344b66;max-width:100%}
+.round-route {padding:10px 14px;gap:7px 13px;font-size:.9rem}
+.round-route a {margin-inline-start:auto;color:#31577f;text-underline-offset:3px}
+.round-mark,.round-note {margin:0;padding:8px 14px 10px;border-top:1px dashed #c1cbd8}
+.round-mark label {display:grid;gap:6px;margin:12px 0 8px;max-width:52rem;font-size:.9rem}
+.round-mark textarea {resize:vertical;max-width:100%;min-width:0}
+.round-note {color:#574562;background:#f6f2f6}
+.round-note p {margin:6px 0}
+.round-history {padding:0;list-style:none}
+.round-history li {display:grid;grid-template-columns:minmax(150px,.4fr) 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #cdd6df}
+.round-history time,.round-history small {color:#56657b;font-size:.87rem}
+.round-history small {display:block;overflow-wrap:anywhere}
+.manual-chart .chart-evidence-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:10px;margin:8px 0 20px}
+.manual-chart .chart-evidence-pair>div {min-width:0;display:flex;flex-direction:column;gap:6px;align-items:stretch;border:1px solid #bfcbd7;background:#f2f5f8;padding:12px}
+.manual-chart .chart-evidence-pair>div:nth-child(even){border-color:#d2c4d9;background:#f8f4f8}
+.chart-evidence-pair dt {font-size:.86rem;font-weight:600;color:#3f506a}
+.chart-evidence-pair dd {display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin:0;color:#253c54;line-height:1.65;overflow-wrap:anywhere}
+.chart-evidence-pair .chart-evidence-link {margin:0;margin-top:auto}
+.source-seq {font-variant-numeric:tabular-nums;color:#516181;font-size:.78rem;padding-right:.5em;border-right:1px solid #99a6b5;margin-right:.3em}
+@media(max-width:560px) {
+  .round-front>header,.round-next,.round-route,.round-notebook {padding-inline:12px}
+  .round-next h3 {font-size:1.25rem}.round-order {margin-inline:12px}
+  .round-route a {margin-inline-start:0}
+  .round-history li {grid-template-columns:1fr;gap:4px}
+  .manual-chart .chart-evidence-pair {grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .round-next a:hover svg {transform:translateX(2px)}
+  .round-next a svg {transition:transform .16s ease-out}
+}
+@media print {
+  .round-return,.round-front,.round-note {display:none!important}
+  .manual-chart .chart-evidence-pair {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .manual-chart .chart-evidence-pair>div {break-inside:avoid;background:white}
+}
+.manual-chart .chart-heading-line h1 {font:650 clamp(1.5rem,3vw,2.25rem)/1.35 "Songti SC","STSong",serif;letter-spacing:.04em;margin:0;color:#243a53}
+.manual-chart .round-mark,.manual-chart .round-note {border-block:1px dashed #c6bbcf;background:#f7f3f8}
+@media print {.manual-chart .round-mark,.manual-chart .round-note{display:none!important}}
+.round-lookup {display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;padding:14px 0;border-bottom:1px solid #c8d1db}
+.round-lookup label {font-weight:600}
+.round-lookup input {min-width:0;width:9rem;padding:7px 9px;border:1px solid #9baabd;border-radius:3px}
+.round-lookup-status {color:#84452e;font-size:.85rem}.round-lookup-status:empty{display:none}

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="812" viewBox="0 0 1120 812" role="img" aria-labelledby="title desc">
+<title id="title">从一项发现回到两份文书</title><desc id="desc">单例聚焦原文，批次保留快照，整改与接班各有办理入口</desc>
+<rect x="0" y="0" width="1120" height="812" fill="#f2f6f8" rx="8" stroke="none"/>
+<rect x="0" y="0" width="1120" height="153" fill="#1b354b" rx="8" stroke="none"/>
+<rect x="0" y="147" width="1120" height="6" fill="#1b354b" rx="0" stroke="none"/>
+<rect x="32" y="26" width="28" height="3" fill="#f3b895" rx="0" stroke="none"/>
+<text x="71" y="33" fill="#f4cbad" font-size="17" font-weight="650" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">病案镜 / 质控流程</text>
+<text x="32" y="91" fill="#fffaf4" font-size="44" font-weight="700" font-family="&#x27;Songti SC&#x27;,&#x27;Noto Serif CJK SC&#x27;,serif">从一项发现回到两份文书</text>
+<text x="34" y="126" fill="#e9e8f0" font-size="19" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">单例聚焦原文，批次保留快照，整改与接班各有办理入口</text>
+<rect x="32" y="180" width="4" height="22" fill="#3c5b74" rx="2" stroke="none"/>
+<text x="46" y="197" fill="#3c5b74" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">核查与定位</text>
+<rect x="32" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="45" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">检索或导入</text>
+<text x="45" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">单例或批次</text>
+<text x="45" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按编号、科室和范围检索</text>
+<path d="M281 267h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="314" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">运行质控</text>
+<text x="314" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">形式和内涵规则</text>
+<text x="314" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">评估适用性并冻结快照</text>
+<path d="M550 267h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="583" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">回到证据</text>
+<text x="583" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">打开规则发现</text>
+<text x="583" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">查看对应字段及文书原句</text>
+<path d="M819 267h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="852" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">人工复核</text>
+<text x="852" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按原文采纳或申诉</text>
+<text x="852" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">结果写入复核记录</text>
+<rect x="32" y="356" width="4" height="22" fill="#aa6543" rx="2" stroke="none"/>
+<text x="46" y="373" fill="#aa6543" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">整改与复查</text>
+<rect x="32" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="45" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">选一项发现</text>
+<text x="45" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">从快照建立任务</text>
+<text x="45" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保留来源证据</text>
+<path d="M281 443h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="314" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">编辑副本</text>
+<text x="314" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">记录待改的字段</text>
+<text x="314" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">运行规则重新核查</text>
+<path d="M550 443h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="583" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">对照两份结果</text>
+<text x="583" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">新增、消失、证据变化</text>
+<text x="583" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">冻结本次复查档案</text>
+<path d="M819 443h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="852" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">复核关闭</text>
+<text x="852" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">关联冻结复查结果</text>
+<text x="852" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按任务登记并留痕</text>
+<rect x="32" y="532" width="4" height="22" fill="#685680" rx="2" stroke="none"/>
+<text x="46" y="549" fill="#685680" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">接班与继续办理</text>
+<rect x="32" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="45" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">冻结待办范围</text>
+<text x="45" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按科室及风险筛选</text>
+<text x="45" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">生成 H 编号底单</text>
+<path d="M281 619h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="301" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="314" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按号调阅</text>
+<text x="314" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">对照原单与当前发现</text>
+<text x="314" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">区分原单和新进待办</text>
+<path d="M550 619h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="570" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="583" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按优先级办理</text>
+<text x="583" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">优先看文书高风险</text>
+<text x="583" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">同风险先看新进待办</text>
+<path d="M819 619h20m-5 -5l5 5-5 5" fill="none" stroke="#3c5b74" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="839" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="852" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">确认接班</text>
+<text x="852" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保存接班时的对照</text>
+<text x="852" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">通过编号回查</text>
+<rect x="32" y="704" width="1056" height="80" fill="#fffdf9" rx="5" stroke="none"/>
+<rect x="32" y="704" width="4" height="80" fill="#aa6543" rx="2" stroke="none"/>
+<text x="47" y="736" fill="#aa6543" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">证据不足时</text>
+<text x="243" y="734" fill="#1b354b" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">在交班底单留待补证便笺并继续下一项。</text>
+<text x="243" y="760" fill="#1b354b" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">拿到材料后回到对应发现核对，也可把该项放回本轮。</text>
+</svg>

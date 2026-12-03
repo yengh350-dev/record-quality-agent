@@ -1,0 +1,23 @@
+.trial-workspace-notice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem 1rem;
+  align-items: baseline;
+  padding: .45rem clamp(.9rem, 4vw, 3.5rem);
+  background: #fff1d8;
+  color: #564022;
+  border-bottom: 1px solid #cfb792;
+  font: 14px/1.5 "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+.trial-workspace-notice strong { color: #674013; }
+.trial-workspace-notice a {
+  margin-inline-start: auto;
+  color: #653c10;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.trial-workspace-notice a:focus-visible { outline: 2px solid #70420c; outline-offset: 3px; }
+@media (max-width: 480px) {
+  .trial-workspace-notice { font-size: 12px; column-gap: .6rem; }
+}
+@media print { .trial-workspace-notice { display: none; } }

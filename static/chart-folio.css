@@ -1,0 +1,21 @@
+.case-heading.folio-heading {border-bottom:3px double #879bb0;}
+.folio-heading h1,.record-paper>header h2 {font-family:"Songti SC","STSong",serif;}
+.document-index {max-width:920px;border-inline:0;border-radius:0;border-color:#b8c6d4;}
+.document-index .folder-symbol {border-radius:3px;}
+.evidence-leaf {
+  color:#283d52; background:#fffefa;
+  border:1px solid #cfd5d8;border-radius:2px;
+  padding:clamp(16px,3vw,36px);
+}
+.evidence-paperhead {display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;border-top:3px double #728396;padding:13px 0;}
+.evidence-paperhead h2 {font:700 clamp(20px,2.2vw,28px)/1.4 "Songti SC","STSong",serif;margin:0;color:#283d52;}
+.evidence-paperhead span {color:#536578;font-size:13px;font-variant-numeric:tabular-nums;}
+.evidence-leaf .source-excerpts {border-inline:0;border-radius:0;border-color:#c3cbd3;}
+.evidence-leaf .source-excerpt {border:0;border-top:1px solid #e2e5eb;padding:16px;background:#f2f5f9;min-width:0;}
+.evidence-leaf .source-excerpt.source-1 {background:#faf3ec;}
+.evidence-leaf .source-excerpt:hover {box-shadow:inset 0 0 0 1px #6b7f99;}
+.evidence-leaf .source-excerpt+ .source-excerpt {border-inline-start:1px solid #ced5dc;}
+@media(max-width:650px) {
+ .evidence-leaf .source-excerpts {grid-template-columns:1fr;}
+ .evidence-leaf .source-excerpt+ .source-excerpt {border-inline-start:0;}
+}

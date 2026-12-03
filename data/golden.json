@@ -1,0 +1,115 @@
+{
+  "RX-001": {
+    "F-ADM-CHIEF": "admission.chief",
+    "C-PRC_DSC_SIDE": "discharge.procedure_side",
+    "C-DX-TRACE": "course.reference"
+  },
+  "RX-002": {
+    "F-CRS-DEADLINE": "course.created_at",
+    "F-CRS-DIFFERENTIAL": "course.differential"
+  },
+  "RX-003": {
+    "C-LAB-RESULT_VALUE": "course.result_value",
+    "F-LAB-RECORDED_BY": "lab.recorded_by"
+  },
+  "RX-004": {
+    "F-ADM-ALLERGY": "admission.allergy",
+    "F-DSC-INSTRUCTIONS": "discharge.instructions"
+  },
+  "RX-005": {},
+  "RX-006": {
+    "C-DX-CHANGE": "discharge.hospital_course",
+    "F-DSC-CLINICIAN": "discharge.clinician"
+  },
+  "RX-007": {
+    "C-PRC_ORDER": "procedure.ended_at",
+    "F-PRC-COMPLICATION": "procedure.complication"
+  },
+  "RX-008": {
+    "F-CASE-WARD": "meta.ward",
+    "C-ADM_CRS_ALLERGY": "admission.allergy"
+  },
+  "RX-009": {
+    "F-ADM-PRESSURE_FORMAT": "admission.pressure",
+    "F-ADM-DEADLINE": "admission.created_at"
+  },
+  "RX-010": {
+    "C-LAB_ORDER": "lab.report_at",
+    "F-LAB-SPECIMEN": "lab.specimen"
+  },
+  "RX-011": {},
+  "RX-012": {
+    "C-ADM_CRS_SIDE": "admission.side",
+    "F-ADM-ILLNESS": "admission.illness"
+  },
+  "RX-013": {
+    "C-CRS_DSC_SIDE": "course.side",
+    "F-CRS-FEATURES": "course.features"
+  },
+  "RX-014": {
+    "C-AGE": "meta.age",
+    "F-DSC-REVIEW_PLAN": "discharge.review_plan"
+  },
+  "RX-015": {
+    "C-SEX": "meta.sex",
+    "F-ADM-FAMILY": "admission.family"
+  },
+  "RX-016": {
+    "C-CONSENT_ORDER": "procedure.started_at",
+    "F-PRC-CLINICIAN": "procedure.clinician"
+  },
+  "RX-017": {},
+  "RX-018": {
+    "C-LAB-RESULT_UNIT": "course.result_unit",
+    "F-ADM-PERSONAL": "admission.personal"
+  },
+  "RX-019": {
+    "C-PLANNED_PRC": "procedure.planned",
+    "F-ADM-TESTS": "admission.tests"
+  },
+  "RX-020": {
+    "C-PRC_DSC_NAME": "procedure.performed",
+    "F-DSC-HOSPITAL_COURSE": "discharge.hospital_course"
+  },
+  "RX-021": {
+    "C-DSC_DATETIME": "meta.discharge_at",
+    "F-DSC-STATUS": "discharge.status"
+  },
+  "RX-022": {
+    "C-CRS_EARLY": "course.created_at",
+    "F-CRS-PLAN": "course.plan"
+  },
+  "RX-023": {},
+  "RX-024": {
+    "C-ONSET_ORDER": "meta.admit_at",
+    "F-ADM-PAST": "admission.past"
+  },
+  "RX-025": {
+    "C-PRC-RECORD": "discharge.operation_performed",
+    "F-ADM-SPECIALTY": "admission.specialty"
+  },
+  "RX-026": {
+    "C-ADM_DONE_EARLY": "admission.created_at",
+    "F-ADM-SURGERY_HISTORY": "admission.surgery_history"
+  },
+  "RX-027": {
+    "C-ADM_DSC_ALLERGY": "admission.allergy",
+    "F-ADM-BREATH": "admission.breath"
+  },
+  "RX-028": {
+    "C-PRC_BEFORE_ADM": "procedure.started_at",
+    "F-ADM-PHYSICAL": "admission.physical"
+  },
+  "RX-029": {},
+  "RX-030": {
+    "C-DSC_BEFORE_PRC": "meta.discharge_at",
+    "F-DSC-REASON": "discharge.reason"
+  },
+  "RX-031": {
+    "C-DSC_BEFORE_ADM": "meta.discharge_at",
+    "C-DSC_BEFORE_PRC": "meta.discharge_at"
+  },
+  "RX-032": {
+    "F-DOC-CRS": "course"
+  }
+}

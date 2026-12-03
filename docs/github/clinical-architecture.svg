@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="812" viewBox="0 0 1120 812" role="img" aria-labelledby="title desc">
+<title id="title">规则、证据与办公记录</title><desc id="desc">可追溯的产物连接规则运行、人工意见、修订副本与接班</desc>
+<rect x="0" y="0" width="1120" height="812" fill="#f2f6f8" rx="8" stroke="none"/>
+<rect x="0" y="0" width="1120" height="153" fill="#1b354b" rx="8" stroke="none"/>
+<rect x="0" y="147" width="1120" height="6" fill="#1b354b" rx="0" stroke="none"/>
+<rect x="32" y="26" width="28" height="3" fill="#f3b895" rx="0" stroke="none"/>
+<text x="71" y="33" fill="#f4cbad" font-size="17" font-weight="650" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">病案镜 / 后端架构</text>
+<text x="32" y="91" fill="#fffaf4" font-size="44" font-weight="700" font-family="&#x27;Songti SC&#x27;,&#x27;Noto Serif CJK SC&#x27;,serif">规则、证据与办公记录</text>
+<text x="34" y="126" fill="#e9e8f0" font-size="19" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">可追溯的产物连接规则运行、人工意见、修订副本与接班</text>
+<rect x="32" y="180" width="4" height="22" fill="#3c5b74" rx="2" stroke="none"/>
+<text x="46" y="197" fill="#3c5b74" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">工作台与 HTTP 接口</text>
+<rect x="32" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="45" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">病案索引</text>
+<text x="45" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">检索合成病例</text>
+<text x="45" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">进入文书与人工复核</text>
+<rect x="301" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="314" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">批次工作</text>
+<text x="314" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">接入预检、冻结及比较</text>
+<text x="314" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保留来源与字段映射</text>
+<rect x="570" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="583" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">本机服务</text>
+<text x="583" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">app.py</text>
+<text x="583" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">提供 HTML、JSON 与导出</text>
+<rect x="839" y="215" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="215" width="250" height="3" fill="#3c5b74" rx="0" stroke="none"/>
+<text x="852" y="248" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">Nexent 接入</text>
+<text x="852" y="278" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">独立 MCP 服务</text>
+<text x="852" y="302" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">目标实例按需绑定工具</text>
+<rect x="32" y="356" width="4" height="22" fill="#aa6543" rx="2" stroke="none"/>
+<text x="46" y="373" fill="#aa6543" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">质控模块</text>
+<rect x="32" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="45" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">数据与规则</text>
+<text x="45" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">data/ · rules.py</text>
+<text x="45" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">病例数据与带版本规则</text>
+<rect x="301" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="314" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">发现与适用性</text>
+<text x="314" y="454" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">engine.py</text>
+<text x="314" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">applicability.py</text>
+<rect x="570" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="583" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">复查和发布</text>
+<text x="583" y="454" fill="#1b354b" font-size="13" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">recheck.py / release_gate.py</text>
+<text x="583" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">差异、样本与门禁结果</text>
+<rect x="839" y="391" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="391" width="250" height="3" fill="#aa6543" rx="0" stroke="none"/>
+<text x="852" y="424" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">底单和阅办</text>
+<text x="852" y="454" fill="#1b354b" font-size="12" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">shift_book.py / shift_round.py</text>
+<text x="852" y="478" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">接班状态与待补证便笺</text>
+<rect x="32" y="532" width="4" height="22" fill="#685680" rx="2" stroke="none"/>
+<text x="46" y="549" fill="#685680" font-size="22" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">SQLite 与可下载档案</text>
+<rect x="32" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="32" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="45" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">运行快照</text>
+<text x="45" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">规则、发现与位置</text>
+<text x="45" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保存使用时的证据</text>
+<rect x="301" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="301" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="314" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">人工台账</text>
+<text x="314" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">复核与整改记录</text>
+<text x="314" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">变更过程可以查阅</text>
+<rect x="570" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="570" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="583" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">交班底单</text>
+<text x="583" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">范围、H 编号和回执</text>
+<text x="583" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">保留跟进记录</text>
+<rect x="839" y="567" width="250" height="105" fill="#fffdf9" rx="5" stroke="#ceccd4"/>
+<rect x="839" y="567" width="250" height="3" fill="#685680" rx="0" stroke="none"/>
+<text x="852" y="600" fill="#1b354b" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">导出</text>
+<text x="852" y="630" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">按流程提供 CSV、JSON</text>
+<text x="852" y="654" fill="#1b354b" font-size="16" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">复查可打印整单</text>
+<rect x="32" y="704" width="1056" height="80" fill="#fffdf9" rx="5" stroke="none"/>
+<rect x="32" y="704" width="4" height="80" fill="#aa6543" rx="2" stroke="none"/>
+<text x="47" y="736" fill="#aa6543" font-size="20" font-weight="700" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">现场试用库</text>
+<text x="243" y="734" fill="#1b354b" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">日常工作区和现场演练使用独立文件，演练沿用合成病案。</text>
+<text x="243" y="760" fill="#1b354b" font-size="17" font-weight="400" font-family="system-ui,&quot;PingFang SC&quot;,&quot;Microsoft Yahei&quot;,&quot;Noto Sans CJK SC&quot;,sans-serif">将工作库备份交接时，可使用随包的本地校验和恢复工具。</text>
+</svg>

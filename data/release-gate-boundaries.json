@@ -1,0 +1,18 @@
+{
+  "schema": "record-quality/release-boundaries.v1",
+  "base_case_id": "RX-005",
+  "probes": [
+    {"id":"B-01","title":"首次病程恰好 8 小时","patch":{"course.created_at":"2026-10-06T16:00:00"},"expected":{"F-CRS-DEADLINE":"pass"}},
+    {"id":"B-02","title":"首次病程比 8 小时晚一微秒","patch":{"course.created_at":"2026-10-06T16:00:00.000001"},"expected":{"F-CRS-DEADLINE":"triggered"}},
+    {"id":"B-03","title":"首次病程时间格式不可解析","patch":{"course.created_at":"2026-10-06T16"},"expected":{"F-CRS-DEADLINE":"unassessable","F-CRS-CREATED_AT_FORMAT":"triggered"}},
+    {"id":"B-04","title":"入院记录恰好 24 小时","patch":{"admission.created_at":"2026-10-07T08:00:00"},"expected":{"F-ADM-DEADLINE":"pass"}},
+    {"id":"B-05","title":"入院记录比 24 小时晚一微秒","patch":{"admission.created_at":"2026-10-07T08:00:00.000001"},"expected":{"F-ADM-DEADLINE":"triggered"}},
+    {"id":"B-06","title":"明确不同检验项目","patch":{"course.result_value":"9.1","course.test":"培训检验项 B"},"expected":{"C-LAB-RESULT_VALUE":"not_applicable"}},
+    {"id":"B-07","title":"比较前提缺失","patch":{"course.result_value":"9.1","course.test":""},"expected":{"C-LAB-RESULT_VALUE":"unassessable"}},
+    {"id":"B-08","title":"同一项目数值不一致","patch":{"course.result_value":"9.1"},"expected":{"C-LAB-RESULT_VALUE":"triggered"}},
+    {"id":"B-09","title":"已有判断但缺少记录依据","patch":{"course.reference":""},"expected":{"C-DX-TRACE":"triggered"}},
+    {"id":"B-10","title":"多个文书问题同时出现","patch":{"admission.created_at":"2026-10-07T08:00:00","course.created_at":"2026-10-06T16:00:00.000001","course.reference":"","course.result_value":"9.1","course.test":"培训检验项 B"},"expected":{"F-ADM-DEADLINE":"pass","F-CRS-DEADLINE":"triggered","C-DX-TRACE":"triggered","C-LAB-RESULT_VALUE":"not_applicable"}},
+    {"id":"B-11","title":"否定操作登记且无操作记录","patch":{"discharge.operation_performed":"否","procedure":null},"expected":{"C-PRC-RECORD":"not_applicable","F-PRC-COMPLICATION":"not_applicable"}},
+    {"id":"B-12","title":"已登记操作但无操作文书","patch":{"procedure":null},"expected":{"C-PRC-RECORD":"triggered","F-PRC-COMPLICATION":"unassessable"}}
+  ]
+}

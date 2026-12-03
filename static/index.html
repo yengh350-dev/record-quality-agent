@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3f8">
+  <meta name="description" content="病案镜模拟病历质控工作台">
+  <link rel="stylesheet" href="/static/app.css">
+  <link rel="stylesheet" href="/static/recheck.css">
+  <link rel="stylesheet" href="/static/planner.css">
+  <link rel="stylesheet" href="/static/applicability.css">
+  <link rel="stylesheet" href="/static/release-gate.css">
+  <link rel="stylesheet" href="/static/taskdesk.css">
+  <link rel="stylesheet" href="/static/intake.css">
+  <link rel="stylesheet" href="/static/intake-compare.css">
+  <link rel="stylesheet" href="/static/adjudication.css">
+  <link rel="stylesheet" href="/static/folders.css">
+  <link rel="stylesheet" href="/static/chart-folio.css">
+  <link rel="stylesheet" href="/static/case-register.css">
+  <link rel="stylesheet" href="/static/case-sheets.css">
+  <link rel="stylesheet" href="/static/review-queue.css">
+  <title>病案镜 · 病历质控工作台</title>
+  <link rel="stylesheet" href="/static/feature-finder.css">
+  <script type="module" src="/static/feature-finder.js"></script>
+  <link rel="stylesheet" href="/static/shift-round.css">
+</head>
+<body data-start-view="cases">
+  <a class="skip" href="#workspace">跳到工作区</a>
+  <div class="shell">
+    <aside class="rail">
+      <a href="#cases" class="brand" aria-label="病案镜首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 19V6a1 1 0 0 1 1-1h7l4 4v5M13 5v4h4M8 12h5M8 15h3" /><circle cx="16.5" cy="16.5" r="3"/><path d="m19 19 2 2"/></svg>
+        </span>
+        <div><strong>病案镜</strong><span>医疗文书质控</span></div>
+      </a>
+      <nav aria-label="主导航" id="navigation"></nav>
+      <div class="rail-foot"><span class="status-dot"></span><div><strong>本地演示工作区</strong><span>仅包含合成病历</span></div></div>
+    </aside>
+    <main id="workspace" tabindex="-1">
+      <header class="topbar"><div role="navigation" aria-label="当前位置" id="breadcrumb"></div><button class="feature-trigger" type="button" aria-label="查找功能" aria-haspopup="dialog" aria-keyshortcuts="Control+K Meta+K"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.2"/><path d="m15.2 15.2 4.7 4.7"/></svg><span class="finder-caption">查找功能</span><kbd aria-hidden="true"></kbd></button>
+        <a class="plain-icon" href="#guide" aria-label="使用说明"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.9.5c0 1.9-3 2.1-3 4M12 17h.01"/></svg></a></header>
+      <div class="content" id="app"><p class="placeholder">正在加载病历工作台…</p></div>
+      <footer>质控结果供参考，最终以质控专家与科室确认为准。　<a class="pilot-entry" href="/static/pilot.html">试用验收</a></footer>
+    </main>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+.review-queue{max-width:990px;margin:auto;color:#2c4057}
+.queue-heading,.queue-caption,.queue-review-bar,.queue-pages{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.queue-heading{border-bottom:3px double #8192a6;padding:10px 0 19px}
+.queue-heading h1,.queue-caption h2{font-family:"Songti SC","STSong",serif}
+.queue-heading p{margin-top:7px;color:#526172}
+.queue-fields{display:flex;flex-wrap:wrap;align-items:end;gap:10px 18px;padding:16px 0}
+.queue-fields label{display:grid;gap:4px;color:#495a6b;font-size:13px}
+.queue-fields select{min-height:38px;padding:5px 25px 5px 8px;border:1px solid #acb7c4;border-radius:3px;background:#fff;color:#293e58}
+.queue-ledger{border:1px solid #c7d0da;background:#fffefc;padding:clamp(14px,2.5vw,30px)}
+.queue-caption{border-bottom:2px solid #78899c;padding:0 0 12px}
+.queue-caption span,.queue-issue small,.queue-rule,.queue-pages span{font-size:13px;color:#556578}
+.queue-ledger ol{list-style:none;padding:0;margin:0}
+.queue-ledger li a{display:grid;grid-template-columns:4.8em minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid #dce0e3;color:#283f59;text-decoration:none}
+.queue-ledger li a:hover{background:#f2f5f9}
+.queue-issue,.queue-issue strong,.queue-issue small{display:block;overflow-wrap:anywhere}
+.queue-issue small{margin-top:3px}
+.queue-pages{justify-content:flex-end;padding-top:14px}
+.queue-pages a,.queue-review-bar a{color:#355681;text-underline-offset:3px}
+.queue-review-bar{background:#edf2f9;border-block:1px solid #c1ccdb;color:#3b536e;padding:10px 13px;margin-bottom:12px;font-size:14px}
+.queue-review-bar a{margin-left:auto}
+.queue-empty{padding:19px 0 6px}
+.register-index-head .register-links{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+@media(max-width:650px){.queue-rule{display:none}.queue-ledger li a{grid-template-columns:4.3em minmax(0,1fr) auto;gap:7px}.queue-heading h1{font-size:1.7rem}.queue-fields{gap:8px}.register-index-head{flex-wrap:wrap}}
+.chart-evidence-link{display:inline-block;margin-inline-start:.9em;color:#355681;font-size:13px;text-underline-offset:3px}
+@media print{.queue-review-bar,.chart-evidence-link{display:none}}
+.shift-actions,.shift-byline{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.shift-freeze{border-top:1px solid #c8cbd0;padding:11px 0 15px}
+.shift-freeze summary,.shift-receipt details>summary{cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.shift-freeze p,.shift-time,.shift-receipt p{color:#526078;font-size:14px}
+.shift-freeze .shift-actions,.shift-receipt .shift-actions{margin:12px 0 8px}
+.shift-actions select{min-height:36px;color:#354663;padding:4px 8px;border:1px solid #9caabd;border-radius:3px;background:white}
+.shift-sheet{max-width:870px}
+.shift-byline{padding:15px 0;margin-bottom:14px;border-bottom:1px solid #b8c5d2;font-size:14px}
+.shift-byline b{color:#4f4573}
+.shift-compare{padding:clamp(12px,2.5vw,26px);border:1px solid #c2cbd6;background:#fffefb}
+.shift-group,.shift-zero{border-bottom:1px solid #c8d0da;margin:0;padding:.72em 0}
+.shift-group summary,.shift-zero{color:#374a64;font-weight:650}
+.shift-group summary{cursor:pointer}
+.shift-group summary strong,.shift-zero strong{float:right;font-size:.9em}
+.shift-pending summary{color:#77501f}.shift-added summary{color:#7c4254}.shift-unmatched summary{color:#654287}
+.shift-group ul{list-style:none;margin:10px 0 0;padding:0}.shift-group li{margin:0;padding:7px 0 7px 13px;border-left:2px solid #c4cfdd}
+.shift-group small,.shift-index small{display:block;font-size:13px;color:#56647a}
+.shift-group li a,.shift-sheet a.link{color:#314f78;text-decoration:underline;text-underline-offset:3px}
+.shift-receipt{padding:14px 0 20px;border-bottom:1px solid #bcc7d3;margin-bottom:12px}
+.shift-receipt h2{font-size:1.25rem}.shift-receipt details{margin:10px 0}
+.shift-index{list-style:none;margin:0;padding:0}.shift-index li a{display:grid;grid-template-columns:minmax(100px,.5fr) 1.6fr auto;gap:12px;align-items:center;border-bottom:1px solid #c8cdd2;padding:14px 0;color:#34465f}
+@media(max-width:540px){.shift-index li a{grid-template-columns:1fr auto}.shift-index li span{grid-column:1/-1;grid-row:2}.shift-index li strong{grid-column:2;grid-row:1}.shift-byline{gap:7px}}

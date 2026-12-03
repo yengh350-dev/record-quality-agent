@@ -1,0 +1,74 @@
+/* The index and checkout slip share the same clinical register. */
+.content[data-section="cases"] { max-width: 1220px; }
+.case-register { --night: #22384c; --ink: #253c50; --rule: #d3dbe1; color: var(--ink); }
+.chart-front {
+  position: relative; isolation: isolate; overflow: hidden; background: var(--night);
+  border-radius: 3px; color: #fffaf4;
+}
+.chart-front-scene { position: absolute; inset: 0 0 0 37%; z-index: -1; }
+.chart-front-scene img { width: 100%; height: 100%; object-fit: cover; object-position: 59% 59%; }
+.chart-front-scene::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, #22384c 0%, #22384cef 7%, #22384c54 42%, transparent 72%);
+}
+.chart-front-type { position: relative; width: 50%; padding: clamp(22px,3vw,40px); }
+.chart-front h1 {
+  font: 650 clamp(36px,4.2vw,62px)/1.12 "Songti SC","STSong","Noto Serif CJK SC",serif;
+  color: #fffaf4; margin: 0 0 12px; letter-spacing: .035em;
+}
+.chart-front-type > p { color: #e0e7ed; margin: 0; font-size: 14px; }
+.chart-census { display: flex; width: fit-content; gap: clamp(13px,2.8vw,40px); margin: 24px 0 0; }
+.chart-census div { display: grid; gap: 3px; }
+.chart-census dt { color: #d4dfe7; font-size: 12px; }
+.chart-census dd { margin: 0; color: white; font: 480 26px/1.15 Georgia,serif; font-variant-numeric: tabular-nums; }
+.chart-census div:last-child dd { color: #ffd7aa; }
+.chart-census small { font: 12px/1.2 system-ui,sans-serif; margin-left: 4px; }
+.register-leaves { min-width: 0; margin-top: 24px; }
+.register-index-head { display: flex; align-items: center; justify-content: space-between; gap: 9px 18px; flex-wrap: wrap; border-bottom: 2px solid #54687a; padding: 0 0 12px; }
+.register-index-head h2 { margin: 0; color: var(--ink); font: 700 27px/1.3 "Songti SC","STSong",serif; }
+.register-cover-fields { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1.65fr); gap: 12px 20px; padding: 14px 0 5px; }
+.register-field { display: grid; gap: 5px; align-content: start; min-width: 0; }
+.register-field > span:first-child, .shift-retrieve label { color: #405269; font-size: 13px; font-weight: 620; }
+.register-filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.register-search { display: flex; align-items: center; gap: 7px; padding: 0 10px; }
+.register-search, .register-field select, .shift-retrieve input {
+  color: #283e54; border: 1px solid #a0afbb; border-radius: 4px; background: #fff; min-height: 41px; font: inherit;
+}
+.register-search svg { flex: none; }
+.register-search input { width: 0; min-width: 0; flex: 1; border: none; background: transparent; font: inherit; }
+.register-search input:focus-visible { outline: none; }
+.register-search:focus-within, .case-register :is(a,select,button,summary):focus-visible { outline: 2px solid #305d9d; outline-offset: 3px; }
+.register-field select { width: 100%; padding: 5px 8px; font-size: 14px; }
+.shift-retrieve { padding: 9px 0 11px; font-size: 13px; }
+.shift-retrieve summary { cursor: pointer; color: #465776; width: fit-content; padding: 5px 0; }
+.shift-retrieve form { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; margin-top: 6px; }
+.shift-retrieve label { display: grid; gap: 3px; }
+.shift-retrieve input { width: 13em; padding: 6px 10px; }
+.shift-retrieve p:empty { display: none; }
+#caseRows { background: #fff; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+.register-leaves .library-count { padding: 10px 15px; margin: 0; color: #40526a; }
+.register-leaves th { background: #eaf0f4; color: #394e61; }
+.register-leaves td, .register-leaves th { border-color: #dce3e8; }
+.register-leaves .case-code { color: #2c5277; letter-spacing: .03em; }
+.register-leaves .index-pending { color: #884d2e; font-weight: 650; }
+.register-leaves .library-pages { padding-inline: 14px; }
+.register-leaves tbody tr:hover { background-color: #f4f7fa; }
+@media (min-width: 851px) {
+  .register-leaves :is(th,td) { padding-inline: 12px; padding-block: 10px; }
+  .register-leaves td small { max-width: 45ch; white-space: normal; }
+}
+@media (max-width: 650px) {
+  .chart-front-type { width: 76%; padding: 21px 16px; }
+  .chart-front-scene { left: 49%; }
+  .chart-front-scene::after { background: linear-gradient(90deg,#22384c,#22384cc9 26%,#22384c30 80%); }
+  .chart-front h1 { font-size: 34px; }
+  .chart-front-type > p { font-size: 13px; }
+  .chart-census { margin-top: 15px; gap: 12px; }
+  .chart-census dd { font-size: 23px; }
+  .register-leaves { margin-top: 19px; }
+  .register-cover-fields { grid-template-columns: 1fr; gap: 8px; }
+  .register-index-head h2 { font-size: 24px; }
+  .content[data-section="cases"] .register-leaves :is(td,th):nth-child(6) { display: table-cell; }
+  .content[data-section="cases"] .register-leaves :is(td,th):is(:nth-child(3),:nth-child(4),:nth-child(7)) { display: none; }
+  .register-leaves .library-count { padding: 7px; }
+}
